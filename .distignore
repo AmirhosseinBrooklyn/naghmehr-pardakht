@@ -1,0 +1,9 @@
+.git
+.gitignore
+.distignore
+.github
+tests
+README.md
+node_modules
+*.zip
+.DS_Store

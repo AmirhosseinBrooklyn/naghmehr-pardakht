@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dependencies and build output
+node_modules/
+vendor/
+/build/
+/dist/
+*.zip
+
+# Logs, local config, secrets
+*.log
+.env
+.env.*
+debug.log
+*.sql
+*.bak
